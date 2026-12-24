@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Fathan | Portfolio</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px;background:#071426}
+  body{min-height:100vh;background:linear-gradient(180deg,#071426,#0a2a4a) fixed;color:#AAB8C8;font-family:Arial,sans-serif;line-height:1.7}
+  body::before,body::after{content:"";position:fixed;left:0;right:0;bottom:0;z-index:-1;background-repeat:repeat-x;background-size:1200px 100%}
+  body::before{height:45vh;animation:ombak 18s linear infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0 100Q150 30 300 100T600 100T900 100T1200 100V300H0Z' fill='%23006b99' fill-opacity='.45'/%3E%3C/svg%3E")}
+  body::after{height:30vh;animation:ombak 11s linear infinite reverse;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0 100Q150 170 300 100T600 100T900 100T1200 100V300H0Z' fill='%2300e5ff' fill-opacity='.22'/%3E%3C/svg%3E")}
+  @keyframes ombak{from{background-position-x:0}to{background-position-x:1200px}}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{color:#fff;line-height:1.25;margin-bottom:10px}
+  .nav{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:#0b1c33}
+  .logo b{background:#00E5FF;color:#071426;padding:8px 10px;border-radius:50%;margin-right:8px}
+  .menu{display:flex;gap:22px}
+  .menu a:hover{color:#00E5FF}
+  .burger{display:none;background:none;border:0;color:#00E5FF;font-size:1.6rem}
+  section{max-width:1000px;margin:auto;padding:70px 22px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;align-items:center}
+  .label{color:#00E5FF;font-weight:bold}
+  h1{font-size:clamp(2.3rem,7vw,3.8rem)}
+  .btn{display:inline-block;margin:16px 8px 0 0;padding:11px 22px;border:2px solid #00E5FF;border-radius:30px;background:#00E5FF;color:#071426;font-weight:bold}
+  .btn.kosong{background:none;color:#00E5FF}
+  .card{background:#142B45;border-radius:18px;padding:22px;transition:.3s}
+  .card:hover{transform:translateY(-6px);box-shadow:0 0 20px #00E5FF55}
+  .thumb{font-size:3.5rem;text-align:center;padding:28px;margin-bottom:14px;border-radius:12px;background:linear-gradient(135deg,#071426,#0e5a78)}
+  .bar{height:8px;background:#071426;border-radius:8px;margin-bottom:12px}
+  .bar i{display:block;height:100%;background:#00E5FF;border-radius:8px}
+  .wa{position:fixed;right:18px;bottom:18px;background:#00E5FF;color:#071426;padding:12px 18px;border-radius:30px;font-weight:bold}
+  footer{text-align:center;padding:30px 20px 90px}
+  @media(max-width:700px){
+    .burger{display:block}
+    .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;padding:18px 6%;background:#0b1c33}
+    .menu.buka{display:flex}
+  }
+  @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+
+  /* ===== TEMA DAMAI ===== */
+  html{background:#f3e9d2}
+  body{background:linear-gradient(180deg,#a9d3ea,#f8e3b8 55%,#f3e9d2) fixed;color:#4a3b28;font-family:Georgia,serif}
+  body::before{height:38vh;animation:ombak 40s linear infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0 120Q300 20 600 120T1200 120V300H0Z' fill='%238fae5d' fill-opacity='.6'/%3E%3C/svg%3E")}
+  body::after{height:24vh;animation:ombak 22s linear infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' preserveAspectRatio='none'%3E%3Cpath d='M0 140Q150 70 300 140T600 140T900 140T1200 140V300H0Z' fill='%23d4a33c' fill-opacity='.65'/%3E%3C/svg%3E")}
+  h1,h2,h3{color:#3d2c17}
+  .nav{background:#fbf5e6f2;border-bottom:2px solid #b98a32}
+  .logo b,.btn,.wa{background:#6f4e1f;color:#fff8e8;border-color:#6f4e1f}
+  .btn.kosong{background:none;color:#6f4e1f}
+  .label,.menu a:hover,.burger{color:#8a5a12}
+  .card{background:#fffaedee;border:1px solid #d8bd85}
+  .card:hover{box-shadow:0 12px 30px #6f4e1f44}
+  .thumb{background:linear-gradient(135deg,#cfe6f2,#f4d58a)}
+  .bar{background:#e8dcbc}
+  .bar i{background:linear-gradient(90deg,#8fae5d,#d4a33c);transform-origin:left;transition:transform 1.8s ease}
+  .js .bar i{transform:scaleX(0)}
+  .js .tampil .bar i{transform:scaleX(1)}
+  #beranda svg{animation:napas 6s ease-in-out infinite;border-radius:50%}
+  #beranda svg circle{fill:#ffd77a;stroke:#fff4cf}
+  #beranda svg text{fill:#6f4e1f}
+  .pesan{font-size:1.5rem;font-style:italic;color:#6f4e1f;margin:6px 0;animation:muncul 3s ease both}
+  .js section:not(#beranda){opacity:0;transform:translateY(30px);transition:1.4s ease}
+  .js section.tampil:not(#beranda){opacity:1;transform:none}
+  .benih{position:fixed;bottom:-10px;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 8px 3px #fff8;pointer-events:none;animation:terbang linear infinite}
+  @keyframes napas{50%{transform:scale(1.04);filter:drop-shadow(0 0 30px #ffd77a)}}
+  @keyframes muncul{from{opacity:0;letter-spacing:.3em}}
+  @keyframes terbang{to{transform:translate(25vw,-105vh);opacity:0}}
+  @media(max-width:700px){.menu{background:#fbf5e6}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.benih{display:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#beranda"><b>MF</b>Muhammad Fathan</a>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <nav class="menu" id="menu">
+    <a href="#beranda">Beranda</a><a href="#tentang">Profil</a><a href="#latar">Latar Belakang</a><a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section id="beranda" class="grid">
+  <div>
+    <p class="label">Halo, selamat datang!</p>
+    <h1>Muhammad Fathan.</h1>
+    <p class="pesan">“I have no enemies.”</p>
+    <p>Ini halaman perkenalan dan perjalanan belajar saya.</p>
+    <a class="btn" href="#latar">Latar Belakang Saya</a>
+    <a class="btn kosong" href="#kontak">Sapa Saya</a>
+  </div>
+  <svg viewBox="0 0 200 200" role="img" aria-label="Inisial MF">
+    <circle cx="100" cy="100" r="85" fill="#142B45" stroke="#00E5FF" stroke-width="5"/>
+    <text x="100" y="124" text-anchor="middle" font-size="68" font-weight="bold" fill="#00E5FF">MF</text>
+  </svg>
+</section>
+
+<section id="tentang">
+  <h2>Siapa Saya?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Cerita Singkat</h3><p>Saya adalah seorang aspiring programmer yang sedang belajar dan mengembangkan kemampuan di bidang pemrograman. Saya terus berusaha memahami teknologi, membuat program, dan menciptakan karya digital melalui proses belajar.</p>
+      <p>Hobi: main bola dan game.</p>
+    </div>
+    <div class="card">
+      <h3>Kemampuan</h3>
+      HTML 5%<div class="bar"><i style="width:5%"></i></div>
+      CSS 5%<div class="bar"><i style="width:5%"></i></div>
+      JavaScript 5%<div class="bar"><i style="width:5%"></i></div>
+      C++ 5%<div class="bar"><i style="width:5%"></i></div>
+      Microsoft Word 50%<div class="bar"><i style="width:50%"></i></div>
+
+     
+    </div>
+  </div>
+</section>
+
+<section id="latar">
+  <h2>Latar Belakang</h2>
+  <div class="grid">
+    <div class="card"><div class="thumb">🏫</div><h3>Sekolah</h3><p>INAR</p></div>
+    <div class="card"><div class="thumb">🎓</div><h3>Pendidikan Sekarang</h3><p>ILMU KOMPUTER</p></div>
+    <div class="card"><div class="thumb">🎯</div><h3>Tujuan</h3><p>Programmer</p></div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2>Ayo Terhubung</h2>
+  <div class="card">
+    <p>Gmail: <a href="mailto:fatamuhammad97@gmail.com">fatamuhammad97@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/6282275960235">082275960235</a></p>
+       <p>Lokasi: Indonesia</p>
+    <a class="btn" href="mailto:fatamuhammad97@gmail.com">Kirim Email</a>
+  </div>
+</section>
+
+<footer>© 2026 <b>Muhammad Fathan</b></footer>
+<a class="wa" href="https://wa.me/6282275960235">WA</a>
+
+<script>
+  const menu = document.getElementById("menu");
+  document.getElementById("burger").onclick = () => menu.classList.toggle("buka");
+  menu.onclick = () => menu.classList.remove("buka");
+
+  if ("IntersectionObserver" in window) {
+    document.documentElement.classList.add("js");
+    const amati = new IntersectionObserver(daftar => daftar.forEach(d => {
+      if (d.isIntersecting) d.target.classList.add("tampil");
+    }), { threshold: 0.1 });
+    document.querySelectorAll("section").forEach(s => amati.observe(s));
+  }
+  for (let i = 0; i < 24; i++) {
+    const b = document.createElement("i");
+    b.className = "benih";
+    b.style.left = Math.random() * 90 + "%";
+    b.style.animationDuration = 10 + Math.random() * 10 + "s";
+    b.style.animationDelay = -Math.random() * 15 + "s";
+    document.body.appendChild(b);
+  }
+</script>
+</body>
+</html>
